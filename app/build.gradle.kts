@@ -13,11 +13,11 @@ plugins {
 }
 
 android {
-    namespace = "org.lineageos.aperture"
+    namespace = "org.linkos.aperture"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "org.lineageos.aperture"
+        applicationId = "org.linkos.aperture"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
